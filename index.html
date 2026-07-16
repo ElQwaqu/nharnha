@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dear, Nhanha ❤️</title>
+  <meta name="description" content="A tiny place on the internet, made just for you." />
+
+  <!-- Google Fonts: Caveat (handwritten headings) + Nunito (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Nunito:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating background decorations (pure CSS animation, purely decorative) -->
+  <div class="bg-decor" aria-hidden="true">
+    <span class="decor decor--heart" style="left:6%; animation-delay:0s; animation-duration:14s;">❤</span>
+    <span class="decor decor--star" style="left:16%; animation-delay:2s; animation-duration:18s;">✦</span>
+    <span class="decor decor--sparkle" style="left:28%; animation-delay:5s; animation-duration:16s;">✨</span>
+    <span class="decor decor--heart" style="left:42%; animation-delay:1s; animation-duration:20s;">❤</span>
+    <span class="decor decor--star" style="left:58%; animation-delay:7s; animation-duration:15s;">✦</span>
+    <span class="decor decor--sparkle" style="left:70%; animation-delay:3s; animation-duration:19s;">✨</span>
+    <span class="decor decor--heart" style="left:82%; animation-delay:6s; animation-duration:17s;">❤</span>
+    <span class="decor decor--star" style="left:92%; animation-delay:4s; animation-duration:21s;">✦</span>
+    <span class="decor decor--sparkle" style="left:12%; animation-delay:9s; animation-duration:13s;">✨</span>
+    <span class="decor decor--heart" style="left:65%; animation-delay:10s; animation-duration:22s;">❤</span>
+  </div>
+
+  <main class="page">
+
+    <!-- ===================== Landing Section ===================== -->
+    <header class="section landing fade-in" id="landing">
+      <div class="container">
+        <p class="eyebrow">for <span class="her-name">you</span></p>
+        <h1 class="landing__title">Hello, <span class="her-name">you</span>.</h1>
+        <p class="landing__line">You made it.</p>
+        <p class="landing__line">I know work can be exhausting sometimes.</p>
+        <p class="landing__line">So instead of sending another text&hellip;</p>
+        <p class="landing__line">I made you a tiny place on the internet.</p>
+        <p class="landing__line">Take your time.</p>
+        <p class="landing__line landing__line--last">Everything here was made for you.</p>
+
+        <button type="button" class="btn btn--primary landing__cta" id="open-letter-btn">
+          💌 Open My Letter
+        </button>
+      </div>
+    </header>
+
+    <!-- ===================== Letter Section ===================== -->
+    <section class="section letter fade-in" id="letter" aria-label="A letter for you">
+      <div class="container">
+        <h2 class="section-title">A Little Letter</h2>
+        <div class="paper">
+          <p class="paper__title">For You</p>
+          <p class="paper__text" id="letter-text" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Music Section ===================== -->
+    <section class="section music fade-in" id="music" aria-label="Our song">
+      <div class="container">
+        <h2 class="section-title">Our Song</h2>
+        <div class="album-card">
+          <div class="album-card__art" aria-hidden="true">
+            <span class="album-card__note">♪</span>
+          </div>
+          <div class="album-card__info">
+            <p class="album-card__song">Photograph</p>
+            <p class="album-card__artist">by Ed Sheeran</p>
+            <a
+              class="btn btn--secondary album-card__link"
+              id="youtube-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              ▶ Listen on YouTube
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Countdown Section ===================== -->
+    <section class="section countdown fade-in" id="countdown" aria-label="Countdown to next chapter">
+      <div class="container">
+        <h2 class="section-title">✨ Next Chapter</h2>
+
+        <div class="countdown__scene" aria-hidden="true">
+          <span class="runner runner--boy">🏃</span>
+          <span class="runner-heart">❤</span>
+          <span class="runner runner--girl">🏃‍♀️</span>
+        </div>
+
+        <div class="countdown__grid" id="countdown-grid">
+          <div class="countdown__unit">
+            <span class="countdown__value" id="countdown-days">00</span>
+            <span class="countdown__label">Days</span>
+          </div>
+          <div class="countdown__unit">
+            <span class="countdown__value" id="countdown-hours">00</span>
+            <span class="countdown__label">Hours</span>
+          </div>
+          <div class="countdown__unit">
+            <span class="countdown__value" id="countdown-minutes">00</span>
+            <span class="countdown__label">Minutes</span>
+          </div>
+          <div class="countdown__unit">
+            <span class="countdown__value" id="countdown-seconds">00</span>
+            <span class="countdown__label">Seconds</span>
+          </div>
+        </div>
+
+        <p class="countdown__message" id="countdown-message">Every second is one second closer.</p>
+      </div>
+    </section>
+
+    <!-- ===================== Smile Generator ===================== -->
+    <section class="section smile fade-in" id="smile" aria-label="Need a smile">
+      <div class="container">
+        <h2 class="section-title">Need a Smile?</h2>
+        <p class="smile__hint">More Clicks, More Smiles</p>
+        <button type="button" class="btn btn--primary smile__btn" id="smile-btn">
+          Give me a smile 🙂
+        </button>
+        <p class="smile__message" id="smile-message">&nbsp;</p>
+      </div>
+    </section>
+
+    <!-- ===================== Developer Recovery Terminal ===================== -->
+    <section class="section recovery fade-in" id="recovery" aria-label="Developer recovery terminal">
+      <div class="container">
+        <h2 class="section-title">Developer Recovery</h2>
+
+        <div class="terminal" role="group" aria-label="Fake system status terminal">
+          <div class="terminal__bar">
+            <span class="terminal__dot terminal__dot--red"></span>
+            <span class="terminal__dot terminal__dot--yellow"></span>
+            <span class="terminal__dot terminal__dot--green"></span>
+            <span class="terminal__title">you@heart: ~</span>
+          </div>
+          <pre class="terminal__body" id="terminal-body">$ system-status
+
+Energy
+[██░░░░░░░░]
+
+Stress
+[██████████]
+
+Coffee
+[██████░░░░]
+
+Recommendation
+  sudo take-a-break
+</pre>
+        </div>
+
+        <button type="button" class="btn btn--secondary recovery__btn" id="recovery-btn">
+          Run Recovery
+        </button>
+      </div>
+    </section>
+
+    <!-- ===================== Secret Section ===================== -->
+    <section class="section secret fade-in" id="secret" aria-label="Secret">
+      <div class="container">
+        <button type="button" class="secret__btn" id="secret-btn" aria-label="Secret button, click me">
+          ?
+        </button>
+      </div>
+    </section>
+
+    <!-- ===================== Footer ===================== -->
+    <footer class="footer">
+      <div class="container">
+        <p class="footer__made">Made with</p>
+        <p class="footer__stack">HTML &middot; CSS &middot; JavaScript</p>
+        <p class="footer__line">and quite a lot of thinking about you.</p>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- ===================== Secret Modal ===================== -->
+  <div class="modal-overlay" id="secret-modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="secret-modal-title">
+      <button type="button" class="modal__close" id="secret-modal-close" aria-label="Close">&times;</button>
+      <p class="modal__title" id="secret-modal-title">You found the secret.</p>
+      <p class="modal__text">I knew you'd click everything.</p>
+      <p class="modal__heart">❤</p>
+    </div>
+  </div>
+
+  <!-- Konami code toast -->
+  <div class="toast" id="konami-toast" hidden>Developer Mode Enabled ❤️</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
